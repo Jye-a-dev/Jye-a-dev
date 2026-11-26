@@ -92,12 +92,12 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats-jye.vercel.app/api/top-langs/?username=Jye-a-dev&layout=donut&langs_count=10&theme=radical&hide_border=true&cache_seconds=1800&v=2"
+    src="https://github-readme-stats-jye.vercel.app/api/top-langs/?username=Jye-a-dev&layout=donut&langs_count=1000&theme=radical&hide_border=true&cache_seconds=1800&v=2"
     width="46%"
     alt="Top Languages Donut"
   />
   <img
-    src="https://github-readme-stats-jye.vercel.app/api/top-langs/?username=Jye-a-dev&layout=compact&langs_count=10&theme=radical&hide_border=true&cache_seconds=1800&v=2"
+    src="https://github-readme-stats-jye.vercel.app/api/top-langs/?username=Jye-a-dev&layout=compact&langs_count=1000&theme=radical&hide_border=true&cache_seconds=1800&v=2"
     width="46%"
     alt="Top Languages Compact"
   />
