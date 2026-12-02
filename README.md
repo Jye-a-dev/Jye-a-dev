@@ -105,7 +105,7 @@
 
 <!-- Animated Contribution Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jye-a-dev&theme=react-dark&bg_color=141321&color=7f5af0&line=2cb67d&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+ <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jye-a-dev&theme=react-dark&bg_color=141321&color=7f5af0&line=2cb67d&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Rainbow Divider" />
