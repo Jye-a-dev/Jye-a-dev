@@ -1,4 +1,4 @@
-<!-- ==================== ANIMATED HEADER BANNER ==================== -->
+<!-- ==================== BACKGROUND IMAGE + ANIMATED HEADER BANNER ==================== -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:6246ea,100:2cb67d&height=200&section=header&text=Nguyễn%20Việt%20Duy%20Khoa&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=aka%20Jye%20%7C%20Fullstack%20Software%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
@@ -115,4 +115,5 @@
   <img src="https://readme-daily-quotes.vercel.app/api?theme=radical" alt="Daily Quote" />
   <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2cb67d,50:6246ea,100:7f5af0&height=120&section=footer&text=Thanks%20for%20visiting%20my%20GitHub%20profile!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=65&animation=twinkling" width="100%" alt="Footer Banner" />
+   <img src="https://soviet-art.ru/wp-content/uploads/2017/04/Detail-of-painting.-Moscow.jpg" width="60%" alt="Background Banner" />
 </div>
