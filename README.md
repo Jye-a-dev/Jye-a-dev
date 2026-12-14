@@ -13,7 +13,7 @@
 <!-- ==================== BADGES & VISITOR COUNTER ==================== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Jye-a-dev&color=7f5af0&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Count" />
-  <a href="https://jye-the-deverloper.vercel.app" target="_blank">
+  <a href="https://allaboutit.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-jye--dev-2cb67d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:shokoste1@gmail.com">
