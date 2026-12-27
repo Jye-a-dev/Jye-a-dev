@@ -56,6 +56,8 @@
 <!-- ==================== TECH STACK ==================== -->
 ## 🛠 Tech Stack & Tools
 
+https://allaboutit.devs.surf/
+
 <div align="center">
   <p><b>Core Languages & Frameworks</b></p>
   <a href="https://skillicons.dev">
